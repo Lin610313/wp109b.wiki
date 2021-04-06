@@ -64,9 +64,14 @@
 ```md
 下載專案
 $ git clone https://github.com/xxxxxxx/xxx.git
+
 將專案推回
 $ git add -A
 $ git commit -m "xxxxxxxx" /*xx以英文標示*/
 $ git push origin main
+
+如果你是第一次在自己電腦上用git push，那麼必須要先設定自己的電子郵件和名稱，名字必須是github上的帳號。
+$ git config --global user.email "xxxxx@gmail.com"
+$ git config --global user.name "xxxxx"
 
 ```
