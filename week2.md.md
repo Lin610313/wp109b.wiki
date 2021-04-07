@@ -16,7 +16,7 @@
 ```
 ## HTML Formatting Elements
 
-```
+```md
 ● <b> - Bold text  ※粗體文字
 ● <strong> - Important text   ※重要文字
 ● <i> - Italic text   ※斜體文字
