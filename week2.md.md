@@ -29,3 +29,15 @@
 ● <sub> - Subscript text    ※下標文字
 ● <sup> - Superscript text     ※上標文字
 ```
+
+## HTML Quotation and Citation Elements
+
+*[引用](Quotation1.md)
+```md
+<blockquote>
+<q>
+<abbr>
+<address>
+<cite>
+<bdo>
+```
