@@ -49,3 +49,11 @@
 ```md
 <!-- Write your comments here -->
 ```
+
+## HTML Color
+
+*[顏色](color.md)
+
+```md
+<h1 style="background-color:Tomato;">Tomato</h1>
+```
