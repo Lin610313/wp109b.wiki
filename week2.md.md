@@ -1,4 +1,4 @@
-### # 第二週筆記
+## ### # 第二週筆記
 
 ## 超連結
 
@@ -168,6 +168,18 @@ function myFunction() {
 <p>This is garagraph</p>
 <p>This is garagraph</p>
 <p id="p01">Hello world</p>
+
+</body>
+</html>
+```
+## w3school
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>網頁設計</h2>
+<p><a href=https://www.w3schools.com/html>w3schools HTML簡介</a></p>
 
 </body>
 </html>
