@@ -147,3 +147,28 @@ function myFunction() {
 </body>
 </html>
 ```
+
+## Html id
+*[CSS的定位](id.md)
+```md
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#p01 {
+  
+  color: blue;
+  
+} 
+</style>
+</head>
+<body>
+
+
+<p>This is garagraph</p>
+<p>This is garagraph</p>
+<p id="p01">Hello world</p>
+
+</body>
+</html>
+```
