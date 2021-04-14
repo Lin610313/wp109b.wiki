@@ -4,3 +4,4 @@
 [林庭光](https://www.w3schools.com/html/styles.css)htmlColor2的網頁設計筆記
 [w3schools](https://www.w3schools.com/html) HTML簡介
 [From nand to tetris](https://www.nand2tetris.org/)題目練習
+[大學課程安排](https://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E8%AA%B2%E7%A8%8B/README.md)的課表
