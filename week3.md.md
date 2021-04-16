@@ -182,3 +182,7 @@ rgba(red,green,blue,透明度)
   <h1>30% opacity</h1>
 </div>
 ```
+## background image(背景)
+```
+ background-image: url("paper.gif");
+```
