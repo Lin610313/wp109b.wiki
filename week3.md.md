@@ -14,11 +14,11 @@
 ## 
 CSS Syntax
 
-selector            declaration    
-  ↓            ↓ ↓ ↓ ↓  ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
-  h1       {c o l o r: blue ; font-size : 12px;}
-              ↑          ↑       ↑          ↑
-            property   value  property    value
+●  selector            declaration    
+●    ↓            ↓ ↓ ↓ ↓  ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓
+●    h1       {c o l o r: blue ; font-size : 12px;}
+●                ↑          ↑       ↑          ↑
+●              property   value  property    value
 
 The selector points to the HTML element you want to style.
 
