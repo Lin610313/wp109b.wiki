@@ -148,4 +148,13 @@ p#wolf {
 ## *****
 ```
 * 代表全部套用
+h1, h2, p {
+  text-align: center;
+  color: red;
+}
+or
+* {
+  text-align: center;
+  color: blue;
+}
 ```
