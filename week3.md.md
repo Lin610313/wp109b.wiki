@@ -20,6 +20,7 @@ CSS Syntax
 ●                ↑          ↑       ↑          ↑           
 ●              property   value  property    value         
 ```
+```
 The selector points to the HTML element you want to style.
 
 The declaration block contains one or more declarations separated by semicolons.
