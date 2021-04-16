@@ -60,7 +60,7 @@ p {
 </body>
 </html>
 ```
-###The CSS id Selector
+###The CSS id Selector    (Only)
 
 ```
 The id selector uses the id attribute of an HTML element to select a specific element.
@@ -84,6 +84,31 @@ To select an element with a specific id, write a hash (#) character, followed by
 
 <p id="para1">Hello World!</p>
 <p>This paragraph is not affected by the style.</p>
+
+</body>
+</html>
+```
+### The CSS class Selector   (Not Only)
+```
+The class selector selects HTML elements with a specific class attribute.
+
+To select elements with a specific class, write a period (.) character, followed by the class name.
+```
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.center {
+  text-align: center;
+  color: red;
+}
+</style>
+</head>
+<body>
+
+<h1 class="center">Red and center-aligned heading</h1>
+<p class="center">Red and center-aligned paragraph.</p> 
 
 </body>
 </html>
