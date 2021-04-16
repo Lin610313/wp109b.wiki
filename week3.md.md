@@ -13,13 +13,13 @@
 ```
 ## 
 CSS Syntax
-
-●  selector            declaration                          /n
-●    ↓            ↓ ↓ ↓ ↓  ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓                /n
-●    h1       {c o l o r: blue ; font-size : 12px;}         /n 
-●                ↑          ↑       ↑          ↑            /n
-●              property   value  property    value          /n
-
+```
+●  selector            declaration                          
+●    ↓            ↓ ↓ ↓ ↓  ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓                
+●    h1       {c o l o r: blue ; font-size : 12px;}         
+●                ↑          ↑       ↑          ↑           
+●              property   value  property    value         
+```
 The selector points to the HTML element you want to style.
 
 The declaration block contains one or more declarations separated by semicolons.
