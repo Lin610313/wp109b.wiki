@@ -115,3 +115,7 @@ To select elements with a specific class, write a period (.) character, followed
 </body>
 </html>
 ```
+### 
+1.The CSS element Selector    p(無)//對應到tag---→h1、p、a(超連結)
+2.The CSS id Selector         #paral(#)
+3.The CSS class Selector      .center(.)
