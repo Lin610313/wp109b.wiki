@@ -1,4 +1,4 @@
-## # 第三週筆記
+# 第三週筆記
 
 ## CSS
 
@@ -166,4 +166,19 @@ CSS
 
 HTML
 <!--    -->
+```
+## CSS color
+```
+opacity----->透明度0.0--->1.0
+rgba(red,green,blue,透明度)
+
+(寫死的)
+<div style="opacity:0.3;">
+  <h1>30% opacity</h1>
+</div>
+
+(套用的)
+<div class="second">
+  <h1>30% opacity</h1>
+</div>
 ```
