@@ -109,6 +109,8 @@ To select elements with a specific class, write a period (.) character, followed
 
 <h1 class="center">Red and center-aligned heading</h1>
 <p class="center">Red and center-aligned paragraph.</p> 
+<h1>Red and center-aligned heading</h1>
+<p>Red and center-aligned paragraph.</p> 
 
 </body>
 </html>
