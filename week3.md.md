@@ -116,6 +116,32 @@ To select elements with a specific class, write a period (.) character, followed
 </html>
 ```
 ### 
+```
 1.The CSS element Selector    p(無)//對應到tag---→h1、p、a(超連結)
-2.The CSS id Selector         #paral(#)
-3.The CSS class Selector      .center(.)
+2.The CSS id Selector         #paral(#)//對應到id---→<id="x"></p>-------<<<<套回--#x{   }
+3.The CSS class Selector      .center(.)//對應到class---→<p class="x">-------<<<<套回--.x{   }
+```
+```超連結比較
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p.center {
+  text-align: center;
+  color: red;
+}
+p#wolf {
+  text-align: center;
+  color: lightblue;
+}
+</style>
+</head>
+<body>
+
+<h1 class="center">This heading will not be affected</h1>
+<p class="center">This paragraph will be red and center-aligned.</p> 
+<p>This paragraph will be red and center-aligned.</p> 
+<p id="wolf">This paragraph will be red and center-aligned.</p> 
+</body>
+</html>
+```
