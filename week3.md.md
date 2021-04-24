@@ -184,5 +184,51 @@ rgba(red,green,blue,透明度)
 ```
 ## background image(背景)
 ```
- background-image: url("paper.gif");
+ background-image: url("paper.gif");//背景檔案
+ background-repeat: repeat-x;//重複X，不重複y
+ background-repeat: no-repeat;//不重複
+ background-position: right top;//擺放位置
+```
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+}
+</style>
+</head>
+<body>
+
+<h1>Hello World!</h1>
+<p>W3Schools background image example.</p>
+<p>The background image is only showing once, but it is disturbing the reader!</p>
+
+</body>
+</html>
+```
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  margin-right: 200px;
+}
+</style>
+</head>
+<body>
+
+<h1>Hello World!</h1>
+<p>W3Schools background no-repeat, set position example.</p>
+<p>Now the background image is only shown once, and positioned away from the text.</p>
+<p>In this example we have also added a margin on the right side, so the background image will never disturb the text.</p>
+
+</body>
+</html>
 ```
