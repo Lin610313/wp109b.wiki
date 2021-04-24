@@ -258,3 +258,17 @@ none - Defines no border
 hidden - Defines a hidden border
 The border-style property can have from one to four values (for the top border, right border, bottom border, and the left border).
 ```
+## CSS Outline
+```
+｜ ————————————————————————————————————————————————————————————｜
+｜                       Outline                               ｜
+｜ ——————————————————————————————————————————————————｜        ｜
+｜                       Border                      ｜        ｜
+｜    ｜      ｜———————————————————————————｜        ｜        ｜
+｜    ｜      ｜         Content           ｜        ｜        ｜
+｜    ｜      ｜———————————————————————————｜        ｜        ｜
+｜    ｜                 Border                     ｜         ｜
+｜    ｜————————————————————————————————————————————｜         ｜
+｜                       Outline                               ｜
+｜ ————————————————————————————————————————————————————————————｜
+```
