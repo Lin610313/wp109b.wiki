@@ -403,3 +403,9 @@ div.absolute {
 </html>
 
 ```
+## Descendant Selector
+```
+div p {
+  background-color: yellow;
+}
+```
