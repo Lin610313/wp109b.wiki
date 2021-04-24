@@ -315,3 +315,27 @@ white-space: nowrap;
 ```
 small-caps—→小寫轉大寫，原本大寫會變更大
 ```
+## CSS Lists
+
+### Unordered Lists:
+```    
+● Coffee
+○ Tea
+● Coca Cola
+○ Coffee
+● Tea
+○ Coca Cola
+```
+### Ordered Lists:
+```
+1. Coffee
+2. Tea
+3. Coca Cola
+I. Coffee
+II. Tea
+III. Coca Cola
+```
+```
+● unordered lists (<ul>) - the list items are marked with bullets
+○ ordered lists (<ol>) - the list items are marked with numbers or letters
+```
