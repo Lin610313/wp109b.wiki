@@ -272,3 +272,42 @@ The border-style property can have from one to four values (for the top border, 
 ｜                       Outline                               ｜
 ｜ ————————————————————————————————————————————————————————————｜
 ```
+## Text Alignment
+```
+text-align: center;
+text-align: left;
+text-align:  right;
+```
+## Text Decoration
+```
+text-decoration: none;
+text-decoration: overline;
+text-decoration: line-through;
+text-decoration: underline;
+```
+## Text Indentation
+```
+text-indent: 50px;
+```
+### Letter Spacing
+```
+h1 {
+  letter-spacing: 3px;
+}
+
+h2 {
+  letter-spacing: -3px;
+}
+```
+### Line Height
+```
+line-height: 0.8;
+```
+### Word Spacing
+```
+word-spacing: 10px;
+```
+### White Space
+```
+white-space: nowrap;
+```
