@@ -311,3 +311,7 @@ word-spacing: 10px;
 ```
 white-space: nowrap;
 ```
+## CSS Font
+```
+small-caps—→小寫轉大寫，原本大寫會變更大
+```
