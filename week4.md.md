@@ -63,3 +63,62 @@ div ~ p {
 <p>Paragraph 4.</p>
 
 ```
+## CSS Overflow
+### visible
+```
+You can use the overflow property when you want to have better control of the layout. The overflow property specifies what happens if content overflows an element's box.
+會超出框外
+```
+```
+div {
+  width: 200px;
+  height: 50px;
+  background-color: #eee;
+  overflow: visible;
+}
+```
+### hidden
+```
+With the hidden value, the overflow is clipped, and the rest of the content is hidden:
+會遮住框外的地方
+```
+```
+div {
+  overflow: hidden;
+}
+```
+### scroll
+```
+Setting the value to scroll, the overflow is clipped and a scrollbar is added to scroll inside the box. Note that this will add a scrollbar both horizontally and vertically (even if you do not need it):
+做出拉條，可上下移動，就算不需要
+```
+```
+div {
+  overflow: scroll;
+}
+
+```
+### auto
+```
+The auto value is similar to scroll, but it adds scrollbars only when necessary:
+類似scroll但只有需要才用
+```
+```
+div {
+  overflow: auto;
+}
+```
+### overflow-x and overflow-y
+```
+The overflow-x and overflow-y properties specifies whether to change the overflow of content just horizontally or vertically (or both):
+
+overflow-x specifies what to do with the left/right edges of the content.
+overflow-y specifies what to do with the top/bottom edges of the content.
+指定X或Y
+```
+```
+div {
+  overflow-x: hidden; /* Hide horizontal scrollbar */
+  overflow-y: scroll; /* Add vertical scrollbar */
+}
+```
