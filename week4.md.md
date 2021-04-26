@@ -267,3 +267,54 @@ One common use for display: inline-block is to display list items horizontally i
   padding: 20px;
 }
 ```
+## Pseudo-classes and CSS Classes
+```
+Pseudo-classes can be combined with CSS classes:
+
+When you hover over the link in the example, it will change color:
+```
+```
+a.highlight:hover {
+  color: #ff0000;
+}
+```
+### Hover on <div>
+```
+An example of using the :hover pseudo-class on a <div> element:
+```
+```
+div:hover {
+  background-color: blue;
+}
+```
+### Simple Tooltip Hover
+```
+Hover over a <div> element to show a <p> element (like a tooltip):
+
+Hover over me to show the <p> element.
+```
+```
+p {
+  display: none;
+  background-color: yellow;
+  padding: 20px;
+}
+
+div:hover p {
+  display: block;
+}
+```
+## The ::first-line Pseudo-element
+```
+The ::first-line pseudo-element is used to add a special style to the first line of a text.
+```
+```
+p::first-line {
+  color: #ff0000;
+  font-variant: small-caps;
+}
+```
+## Transparent Image
+```
+The opacity property can take a value from 0.0 - 1.0. The lower value, the more transparent
+```
