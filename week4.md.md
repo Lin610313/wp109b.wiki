@@ -318,3 +318,67 @@ p::first-line {
 ```
 The opacity property can take a value from 0.0 - 1.0. The lower value, the more transparent
 ```
+## CSS Navigation Bar
+### Navigation Bar = List of Links
+```
+<ul>
+  <li><a href="default.asp">Home</a></li>
+  <li><a href="news.asp">News</a></li>
+  <li><a href="contact.asp">Contact</a></li>
+  <li><a href="about.asp">About</a></li>
+</ul>
+```
+```
+● Home
+● News
+● Contact
+● About
+Note: We use href="#" for test links. In a real web site this would be URLs.
+```
+### Vertical Navigation Bar Examples
+```
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #f1f1f1;
+}
+
+li a {
+  display: block;
+  color: #000;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+/* Change the link color on hover */
+li a:hover {
+  background-color: #555;
+  color: white;
+}
+```
+### CSS [attribute="value"] Selector
+```
+<h2>CSS [attribute="value"] Selector</h2>
+<p>The link with target="_blank" gets a yellow background:</p>
+
+<a href="https://www.w3schools.com">w3schools.com</a>
+<a href="http://www.disney.com" target="_blank">disney.com</a>
+<a href="http://www.wikipedia.org" target="_top">wikipedia.org</a>
+```
+## CSS border-radius-指定每個角
+```
+四個值-border-radius：15px 50px 30px 5px; （第一個值適用於左上角，第二個值適用於右上角，第三個值適用於右下角，第四個值適用於左下角）： 
+```
+```
+三個值-border-radius：15px 50px 30px; （第一個值適用於左上角，第二個值適用於右上角和左下角，第三個值適用於右下角）：
+```
+```
+兩個值-border-radius：15px 50px; （第一個值適用於左上角和右下角，第二個值適用於右上角和左下角）：
+```
+```
+一個值-border-radius：15px; （該值適用於所有四個角，均四捨五入：
+```
+
+
