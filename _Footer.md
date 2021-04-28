@@ -6,3 +6,4 @@
 [From nand to tetris](https://www.nand2tetris.org/)題目練習
 [大學課程安排](https://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E8%AA%B2%E7%A8%8B/README.md)的課表
 [CSS 連結](https://www.w3schools.com/css/css_intro.asp)網頁風格
+JavaScript(http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/oo.md)的物件
