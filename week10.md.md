@@ -72,3 +72,23 @@ console.log("x.dot(y)=",x.dot(y))
 console.log("x.neg=",x.neg(y))
 
 ```
+### animal
+```
+class Dog extends Animal
+{
+    constructor()
+    {
+        super('狗')
+    }
+  say() {console.log(this.name,'旺旺)}
+}
+
+class Animal
+{
+   constructor(name)
+   {
+       this.name=name;
+   }
+   say()  {}
+}
+```
