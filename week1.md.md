@@ -75,3 +75,11 @@ $ git config --global user.email "xxxxx@gmail.com"
 $ git config --global user.name "xxxxx"
 
 ```
+
+````
+cd wp109b/
+git add -A
+git commit -m"add 檔案名 folder"
+git push origin main
+
+```
