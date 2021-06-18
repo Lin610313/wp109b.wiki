@@ -38,4 +38,32 @@
 ```
 ### 超連結套件
 *[vis.js](https://visjs.org/)
+### map
+```
+var map;
+function initMap() {
+  map = new google.maps.Map(document.getElementById('map'), {
+    center: {lat: 25.033408, lng: 121.564099 },
+    zoom: 14
+  });
+```
+### jQuery $
+```
+$代表jQuery
+
+$("button continue").html("Next step.....")
+呼叫jQuery抓取節點
+取節點、修改節點的套件
+```
+### Event
+```
+Mouse Events	Keyboard Events	Form Events	Document/Window Events
+click	keypress	submit	load
+dblclick	keydown	change	resize
+mouseenter	keyup	focus	scroll
+mouseleave	 	blur	unload
+```
+### 超連結數學式
+*[MathJax](https://www.mathjax.org/)
+
 
