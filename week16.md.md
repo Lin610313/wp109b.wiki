@@ -21,6 +21,8 @@ Then, when we started surfing the internet using tablets and mobile phones, fixe
 ```
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
+### Grid Layout
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -66,3 +68,9 @@ Then, when we started surfing the internet using tablets and mobile phones, fixe
 
 </body>
 </html>
+```
+```
+                        Header
+Menu      |       Main           |      Right
+          |                   Footer
+```
